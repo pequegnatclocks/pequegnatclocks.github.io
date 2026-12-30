@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f3ead3"/>
+<rect x="36" y="36" width="1128" height="558" fill="none" stroke="#8a6d3b" stroke-width="4"/>
+<rect x="52" y="52" width="1096" height="526" fill="none" stroke="#a8842c" stroke-width="2"/>
+<g transform="translate(600,215)">
+<circle r="105" fill="#fffdf4" stroke="#5a3d22" stroke-width="10"/>
+<circle r="88" fill="none" stroke="#a8842c" stroke-width="2"/>
+<g stroke="#241a10" stroke-width="6" stroke-linecap="round">
+<line x1="0" y1="-78" x2="0" y2="-64"/><line x1="78" y1="0" x2="64" y2="0"/>
+<line x1="0" y1="78" x2="0" y2="64"/><line x1="-78" y1="0" x2="-64" y2="0"/>
+</g>
+<line x1="0" y1="0" x2="0" y2="-58" stroke="#241a10" stroke-width="9" stroke-linecap="round"/>
+<line x1="0" y1="0" x2="42" y2="24" stroke="#241a10" stroke-width="9" stroke-linecap="round"/>
+<circle r="9" fill="#a8842c"/>
+</g>
+<text x="600" y="430" text-anchor="middle" font-family="Georgia,serif" font-size="82" font-weight="700" letter-spacing="4" fill="#241a10">PEQUEGNAT CLOCKS</text>
+<text x="600" y="492" text-anchor="middle" font-family="Georgia,serif" font-size="34" font-style="italic" fill="#5a3d22">Arthur Pequegnat Clock Company · Berlin/Kitchener, Ontario · 1904–1941</text>
+</svg>

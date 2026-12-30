@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pequegnatclocks.github.io/sitemap.xml
